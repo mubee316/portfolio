@@ -53,7 +53,7 @@ export default function AboutPage() {
                 engineer didn&apos;t start from zero.
               </p>
               <p>
-                Outside work I play football professionally and support Manchester United. I put
+                Outside work I play football and support Manchester United. I put
                 the same effort into myself: building discipline and working to improve in every
                 part of my journey, on and off the pitch. And I keep building side projects, like a
                 multiplayer version of the Name, Place, Animal, Food game we played in school.
