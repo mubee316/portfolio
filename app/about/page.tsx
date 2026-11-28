@@ -6,6 +6,7 @@ import { profile } from "@/content/data";
 
 export const metadata: Metadata = {
   title: "About",
+  alternates: { canonical: "/about" },
   description:
     "Software engineer from Nigeria with a cybersecurity background. How I got here, what I care about, and what I do outside work.",
 };

@@ -7,6 +7,7 @@ import { note, profile } from "@/content/data";
 export const metadata: Metadata = {
   title: note.title,
   description: note.summary,
+  alternates: { canonical: `/notes/${note.slug}` },
 };
 
 export default function NotePage() {

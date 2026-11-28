@@ -1,5 +1,8 @@
 // Everything on the site comes from this file. Edit here, not in the components.
 
+// Change this one line when the .dev domain is live.
+export const siteUrl = "https://mubarak-olalekan.vercel.app";
+
 export const profile = {
   name: "Mubarak Olalekan",
   role: "Software Engineer",

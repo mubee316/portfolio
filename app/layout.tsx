@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { profile } from "@/content/data";
-
-const siteUrl = "https://mubarak-olalekan.vercel.app";
+import { profile, siteUrl } from "@/content/data";
 const description = profile.intro;
 
 export const metadata: Metadata = {
@@ -24,7 +22,32 @@ export const metadata: Metadata = {
     title: `${profile.name}, ${profile.role}`,
     description,
   },
+  alternates: { canonical: "/" },
+  authors: [{ name: profile.name, url: siteUrl }],
+  keywords: [
+    "Mubarak Olalekan",
+    "Mubarak Olalekan software engineer",
+    "Mubarak Olalekan frontend developer",
+    "React developer Nigeria",
+    "Next.js developer Nigeria",
+  ],
   robots: { index: true, follow: true },
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  alternateName: ["Mubarak Olalekan Aboloreoluwa", "M.O.L"],
+  url: siteUrl,
+  image: `${siteUrl}/opengraph-image.png`,
+  jobTitle: profile.role,
+  email: `mailto:${profile.email}`,
+  telephone: "+2349046220634",
+  address: { "@type": "PostalAddress", addressCountry: "NG" },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Ladoke Akintola University of Technology (LAUTECH)" },
+  knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "Firebase", "Paystack", "Web security"],
+  sameAs: [profile.github, profile.linkedin],
 };
 
 export const viewport: Viewport = {
@@ -41,6 +64,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         {children}
       </body>
     </html>
