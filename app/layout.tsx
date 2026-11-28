@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     "Next.js developer Nigeria",
   ],
   robots: { index: true, follow: true },
+  verification: { google: "ZibhiwvNZRc9_9vUCkmnsLeD5it3XhMcq-olnHHPeoY" },
 };
 
 const personJsonLd = {
