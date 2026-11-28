@@ -104,7 +104,7 @@ body {
   flex-direction: column;
   gap: 1.5rem;
 }
-@media (min-width: 768px) and (min-height: 700px) {
+@media (min-width: 640px) and (min-height: 560px) {
   .stack {
     gap: 4rem;
     padding-bottom: 2rem;
@@ -125,7 +125,7 @@ body {
   }
 }
 @supports (animation-timeline: view()) {
-  @media (min-width: 768px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+  @media (min-width: 640px) and (min-height: 560px) and (prefers-reduced-motion: no-preference) {
     .stack-card > article {
       animation: card-rise linear both;
       animation-timeline: view();
@@ -136,10 +136,8 @@ body {
 @keyframes card-rise {
   from {
     transform: translateY(3rem) scale(0.96);
-    opacity: 0.4;
   }
   to {
     transform: none;
-    opacity: 1;
   }
 }
