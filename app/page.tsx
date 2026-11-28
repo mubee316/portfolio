@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import Logo from "@/components/Logo";
 import {
   profile,
   projects,
@@ -244,6 +245,7 @@ export default function Home() {
         {/* Contact */}
         <section id="contact" aria-labelledby="contact-title" className="bg-ink text-paper">
           <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 md:py-28">
+            <Logo className="mb-10 h-12 w-auto [--logo-accent:#3fbf8a]" title="" />
             <h2 id="contact-title" className="font-display text-4xl font-bold tracking-tight sm:text-6xl">
               Building something?
             </h2>

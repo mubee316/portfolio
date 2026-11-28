@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { profile } from "@/content/data";
+import Logo from "@/components/Logo";
 
 const links = [
   { href: "/#work", label: "Work" },
@@ -15,8 +16,9 @@ export default function Nav() {
         aria-label="Main"
         className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-4 sm:px-8"
       >
-        <Link href="/" className="font-display text-lg font-bold tracking-tight">
-          {profile.name}
+        <Link href="/" className="flex items-center gap-3 font-display text-lg font-bold tracking-tight">
+          <Logo className="h-7 w-auto" title="" />
+          <span>{profile.name}</span>
         </Link>
         <div className="flex items-center gap-5 text-[0.95rem] text-ink-2">
           <ul className="hidden items-center gap-5 sm:flex">
