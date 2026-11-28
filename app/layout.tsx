@@ -3,7 +3,7 @@ import "./globals.css";
 import { profile } from "@/content/data";
 
 const siteUrl = "https://mubarak-olalekan.vercel.app";
-const description = `${profile.role} in Nigeria. ${profile.intro}`;
+const description = profile.intro;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: profile.name,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: `${profile.name}, ${profile.role}`,
     description,
   },

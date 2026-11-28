@@ -2,7 +2,7 @@
 
 export const profile = {
   name: "Mubarak Olalekan",
-  role: "Frontend Engineer",
+  role: "Software Engineer",
   email: "mubarakolalekan316@gmail.com",
   whatsapp: "https://wa.me/2349046220634",
   github: "https://github.com/mubee316",
@@ -12,7 +12,7 @@ export const profile = {
   headline:
     "I build the parts of a web product where people sign in, pay, and trust you with their data.",
   intro:
-    "Frontend engineer working in React, Next.js and TypeScript. I've shipped Paystack and Interswitch payments, authentication flows and production security fixes across media, fintech and marketplace products.",
+    "Software engineer focused on the frontend, working in React, Next.js and TypeScript. I've shipped Paystack and Interswitch payments, authentication flows and production security fixes across media, fintech and marketplace products.",
   status:
     "Currently building CheckEdgar's admin panel and public site. Open to remote frontend roles.",
 };
