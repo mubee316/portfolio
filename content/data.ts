@@ -4,6 +4,8 @@ export const profile = {
   name: "Mubarak Olalekan",
   role: "Software Engineer",
   email: "mubarakolalekan316@gmail.com",
+  phone: "+234 904 622 0634",
+  phoneHref: "tel:+2349046220634",
   whatsapp: "https://wa.me/2349046220634",
   github: "https://github.com/mubee316",
   linkedin: "https://www.linkedin.com/in/mubarak-olalekan",

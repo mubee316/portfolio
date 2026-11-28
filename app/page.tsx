@@ -262,6 +262,12 @@ export default function Home() {
             >
               {profile.email}
             </a>
+            <p className="mt-6 text-lg text-paper/80">
+              Or call{" "}
+              <a href={profile.phoneHref} className="whitespace-nowrap font-medium text-paper underline underline-offset-4 hover:text-[#9fd8bf]">
+                {profile.phone}
+              </a>
+            </p>
             <ul className="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-paper/80">
               <li>
                 <a href={profile.whatsapp} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-paper">
