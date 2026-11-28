@@ -5,6 +5,7 @@ import Logo from "@/components/Logo";
 const links = [
   { href: "/#work", label: "Work" },
   { href: "/#experience", label: "Experience" },
+  { href: "/about", label: "About" },
   { href: "/#notes", label: "Notes" },
   { href: "/#contact", label: "Contact" },
 ];

@@ -26,9 +26,9 @@ export default function NotePage() {
         <article className="prose-note mt-10 max-w-[68ch] border-t border-rule pt-4 text-[1.075rem] leading-[1.75]">
           <p>
             On a previous contract I took over six live sites as the only frontend engineer: travel
-            booking, e-commerce and a charity, all on Next.js, Firebase and Vercel. Before shipping
-            any features, I spent the first stretch finding out what could hurt users or the
-            business. Three problems stood out.
+            booking, e-commerce and a charity, all on Next.js, Firebase and Vercel. Alongside the
+            feature work, I found and fixed three problems that could hurt users or the
+            business.
           </p>
 
           <h2>1. API keys committed to git history</h2>
