@@ -83,14 +83,20 @@ export const projects: Project[] = [
   },
   {
     name: "Alafia",
-    kind: "AI symptom checker",
+    kind: "AI health companion",
     years: "2026",
     url: "https://alafia-xi.vercel.app",
     urlLabel: "Live demo",
-    summary: "A side project: a symptom checker built on the Anthropic API.",
-    built: ["Designed and built the app and its Anthropic API integration."],
-    stack: ["React", "Anthropic API"],
+    summary:
+      "A health app for patients and practitioners: ask health questions, check symptoms, look up medicines and message a consultant. It gives general health information, not medical advice.",
+    built: [
+      "An AI health assistant and a symptom checker that returns a structured triage with suggested next steps, built on the Anthropic API.",
+      "Medicine search covering uses, dosage, side effects and interaction warnings.",
+      "A directory of verified consultants by specialty, with real-time messaging and a dashboard for appointments and history.",
+    ],
+    stack: ["Next.js", "Anthropic API", "Real-time messaging"],
   },
+
 ];
 
 export type Role = {
@@ -127,7 +133,7 @@ export const experience: Role[] = [
   {
     company: "VibesMeet",
     title: "Frontend Developer",
-    dates: "Dec 2024 – Jan 2026",
+    dates: "Dec 2024 – Mar 2026",
     summary:
       "Started as an intern, moved to full time. Built the feed, stories and social features, and a PIN-based second step at sign-in.",
   },
