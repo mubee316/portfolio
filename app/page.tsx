@@ -104,10 +104,14 @@ export default function Home() {
           title="Selected work"
           aside="Products I've built or own the frontend for, and what I did on each."
         >
-          <ol className="divide-y divide-rule">
-            {projects.map((p) => (
-              <li key={p.name} className="py-10 first:pt-0 last:pb-0">
-                <article>
+          <ol className="stack">
+            {projects.map((p, i) => (
+              <li
+                key={p.name}
+                className="stack-card"
+                style={{ "--i": i } as React.CSSProperties}
+              >
+                <article className="rounded-2xl border border-rule bg-[#fbfcfa] p-6 shadow-[0_-12px_32px_-16px_rgba(19,32,26,0.18)] sm:p-8">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
                     <h3 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
                       {p.name}

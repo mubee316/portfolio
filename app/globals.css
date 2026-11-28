@@ -96,3 +96,50 @@ body {
 .prose-note li + li {
   margin-top: 0.4em;
 }
+
+/* Sticky stacking cards: each project pins near the top and the next one
+   slides up over it. Desktop only, where every card fits on screen. */
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) and (min-height: 700px) {
+  .stack {
+    gap: 4rem;
+    padding-bottom: 2rem;
+  }
+  .stack-card {
+    position: sticky;
+    top: calc(6.5rem + var(--i) * 1.25rem);
+  }
+  /* Equal heights so a taller card never peeks out under a shorter one. */
+  .stack-card > article {
+    min-height: 31rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .stack-card > article > :last-child {
+    margin-top: auto;
+    padding-top: 1.5rem;
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (min-width: 768px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+    .stack-card > article {
+      animation: card-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+@keyframes card-rise {
+  from {
+    transform: translateY(3rem) scale(0.96);
+    opacity: 0.4;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
