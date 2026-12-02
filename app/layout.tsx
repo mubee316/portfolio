@@ -51,6 +51,15 @@ const personJsonLd = {
   sameAs: [profile.github, profile.linkedin],
 };
 
+// Tells Google the site's name, so results show "Mubarak Olalekan" instead of "Vercel".
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: profile.name,
+  alternateName: ["Mubarak Olalekan Portfolio", "M.O.L"],
+  url: `${siteUrl}/`,
+};
+
 export const viewport: Viewport = {
   themeColor: "#f3f5f0",
 };
@@ -67,7 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify([websiteJsonLd, personJsonLd]) }}
         />
         {children}
       </body>
